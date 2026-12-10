@@ -290,20 +290,13 @@ A beginner Python project focused on developing programming logic and understand
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=arponganapati7-byte&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arponganapati7-byte&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arponganapati7-byte&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arponganapati7-byte\&theme=tokyonight)"     width="95%"     alt="GitHub Profile Summary"   /> \</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=arponganapati7-byte&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arponganapati7-byte&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arponganapati7-byte\&theme=tokyonight)"     height="170"     alt="GitHub Statistics"   />   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arponganapati7-byte&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arponganapati7-byte\&theme=tokyonight)"     height="170"     alt="Most Used Languages"   /> \</p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arponganapati7-byte&theme=tokyo-night&hide_border=true" />
-</p>
+\<p align="center">   \<img     src="[https://streak-stats.demolab.com?user=arponganapati7-byte&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=arponganapati7-byte\&theme=tokyonight\&hide_border=true)"     width="95%"     alt="GitHub Contribution Streak"   /> \</p>
 
 ---
 
