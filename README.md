@@ -137,6 +137,18 @@ My primary focus is building modern web interfaces using React, Next.js, and Jav
 
 ---
 
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="./github-metrics.svg" alt="Arpon's GitHub Metrics" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=arponganapati7-byte&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" width="95%" />
+</p>
+
+---
+
 
 
 ## 🌱 Current Learning Roadmap
